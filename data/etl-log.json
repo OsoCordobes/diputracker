@@ -1,28 +1,5 @@
 [
  {
-  "ts": "2026-10-19T01:21:27.833Z",
-  "script": "etl-nomina",
-  "cambios": [],
-  "errores": [
-   "bloques nuevos no mapeados: ARGENTINA FEDERAL | IZQUIERDA SOCIALISTA - FRENTE DE IZQUIERDA UNIDAD — requiere curaduría (agregar a bloques[] con corto/chip/presidencia)"
-  ],
-  "aborted": true
- },
- {
-  "ts": "2026-10-19T01:21:38.107Z",
-  "script": "etl-votaciones",
-  "nuevasSesiones": 3,
-  "nominalDisponible": false,
-  "errores": [],
-  "fuenteSesiones": "https://www.diputados.gov.ar/sesiones/",
-  "fechasNuevas": [
-   "2026-08-26",
-   "2026-09-09",
-   "2026-10-15"
-  ],
-  "nominalRecursos": 4
- },
- {
   "ts": "2026-10-19T17:32:00.012Z",
   "script": "etl-nomina",
   "cambios": [],
@@ -2283,6 +2260,28 @@
   "nominalDisponible": false,
   "errores": [
    "https://www.diputados.gov.ar/sesiones/: fetch failed",
+   "https://www.hcdn.gob.ar/sesiones/: HTTP 403 en https://www.hcdn.gob.ar/sesiones/",
+   "https://votaciones.hcdn.gob.ar/votaciones/2026: HTTP 403 en https://votaciones.hcdn.gob.ar/votaciones/2026",
+   "listado de sesiones: ninguna fuente de sesiones respondió",
+   "datos.hcdn.gob.ar: HTTP 403 en https://datos.hcdn.gob.ar/api/3/action/package_list"
+  ]
+ },
+ {
+  "ts": "2026-12-08T22:27:05.101Z",
+  "script": "etl-nomina",
+  "cambios": [],
+  "errores": [
+   "HTTP 403 en https://www.diputados.gov.ar/diputados/"
+  ],
+  "aborted": true
+ },
+ {
+  "ts": "2026-12-08T22:27:25.650Z",
+  "script": "etl-votaciones",
+  "nuevasSesiones": 0,
+  "nominalDisponible": false,
+  "errores": [
+   "https://www.diputados.gov.ar/sesiones/: HTTP 403 en https://www.diputados.gov.ar/sesiones/",
    "https://www.hcdn.gob.ar/sesiones/: HTTP 403 en https://www.hcdn.gob.ar/sesiones/",
    "https://votaciones.hcdn.gob.ar/votaciones/2026: HTTP 403 en https://votaciones.hcdn.gob.ar/votaciones/2026",
    "listado de sesiones: ninguna fuente de sesiones respondió",
