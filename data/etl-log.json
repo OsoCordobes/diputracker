@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-11-01T17:09:20.195Z",
-  "script": "etl-nomina",
-  "cambios": [],
-  "errores": [
-   "la nómina oficial devolvió 0 filas (se esperaban 257) — no se modifica nada"
-  ],
-  "aborted": true
- },
- {
-  "ts": "2026-11-01T17:09:30.936Z",
-  "script": "etl-votaciones",
-  "nuevasSesiones": 4,
-  "nominalDisponible": false,
-  "errores": [],
-  "fuenteSesiones": "https://www.diputados.gov.ar/sesiones/",
-  "fechasNuevas": [
-   "2026-08-26",
-   "2026-09-09",
-   "2026-10-15",
-   "2026-10-21"
-  ],
-  "nominalRecursos": 4
- },
- {
   "ts": "2026-11-02T02:35:12.047Z",
   "script": "etl-nomina",
   "cambios": [],
@@ -2305,6 +2281,37 @@
    "2026-11-26",
    "2026-12-02",
    "2026-12-16"
+  ]
+ },
+ {
+  "ts": "2026-12-22T03:58:29.273Z",
+  "script": "etl-nomina",
+  "cambios": [],
+  "errores": [
+   "HTTP 403 en https://www.diputados.gov.ar/diputados/"
+  ],
+  "aborted": true
+ },
+ {
+  "ts": "2026-12-22T03:58:46.475Z",
+  "script": "etl-votaciones",
+  "nuevasSesiones": 9,
+  "nominalDisponible": false,
+  "errores": [
+   "https://www.diputados.gov.ar/sesiones/: HTTP 403 en https://www.diputados.gov.ar/sesiones/",
+   "datos.hcdn.gob.ar: HTTP 403 en https://datos.hcdn.gob.ar/api/3/action/package_list"
+  ],
+  "fuenteSesiones": "https://www.hcdn.gob.ar/sesiones/",
+  "fechasNuevas": [
+   "2026-08-26",
+   "2026-09-09",
+   "2026-10-15",
+   "2026-10-21",
+   "2026-11-18",
+   "2026-11-26",
+   "2026-12-02",
+   "2026-12-16",
+   "2026-12-22"
   ]
  }
 ]
