@@ -1,30 +1,5 @@
 [
  {
-  "ts": "2026-11-06T03:28:49.799Z",
-  "script": "etl-nomina",
-  "cambios": [],
-  "errores": [
-   "bloques nuevos no mapeados: ARGENTINA FEDERAL | IZQUIERDA SOCIALISTA - FRENTE DE IZQUIERDA UNIDAD — requiere curaduría (agregar a bloques[] con corto/chip/presidencia)"
-  ],
-  "aborted": true
- },
- {
-  "ts": "2026-11-06T03:29:05.370Z",
-  "script": "etl-votaciones",
-  "nuevasSesiones": 4,
-  "nominalDisponible": false,
-  "errores": [
-   "datos.hcdn.gob.ar: fetch failed"
-  ],
-  "fuenteSesiones": "https://www.diputados.gov.ar/sesiones/",
-  "fechasNuevas": [
-   "2026-08-26",
-   "2026-09-09",
-   "2026-10-15",
-   "2026-10-21"
-  ]
- },
- {
   "ts": "2026-11-06T18:03:02.685Z",
   "script": "etl-nomina",
   "cambios": [],
@@ -2328,6 +2303,37 @@
  },
  {
   "ts": "2026-12-26T03:07:46.205Z",
+  "script": "etl-votaciones",
+  "nuevasSesiones": 9,
+  "nominalDisponible": false,
+  "errores": [
+   "https://www.diputados.gov.ar/sesiones/: HTTP 403 en https://www.diputados.gov.ar/sesiones/",
+   "datos.hcdn.gob.ar: HTTP 403 en https://datos.hcdn.gob.ar/api/3/action/package_list"
+  ],
+  "fuenteSesiones": "https://www.hcdn.gob.ar/sesiones/",
+  "fechasNuevas": [
+   "2026-08-26",
+   "2026-09-09",
+   "2026-10-15",
+   "2026-10-21",
+   "2026-11-18",
+   "2026-11-26",
+   "2026-12-02",
+   "2026-12-16",
+   "2026-12-22"
+  ]
+ },
+ {
+  "ts": "2026-12-26T16:52:43.229Z",
+  "script": "etl-nomina",
+  "cambios": [],
+  "errores": [
+   "fetch failed"
+  ],
+  "aborted": true
+ },
+ {
+  "ts": "2026-12-26T16:52:59.290Z",
   "script": "etl-votaciones",
   "nuevasSesiones": 9,
   "nominalDisponible": false,
