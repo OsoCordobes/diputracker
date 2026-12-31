@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-11-11T02:51:34.327Z",
-  "script": "etl-nomina",
-  "cambios": [],
-  "errores": [
-   "fetch failed"
-  ],
-  "aborted": true
- },
- {
-  "ts": "2026-11-11T02:53:37.869Z",
-  "script": "etl-votaciones",
-  "nuevasSesiones": 0,
-  "nominalDisponible": false,
-  "errores": [
-   "https://www.diputados.gov.ar/sesiones/: fetch failed",
-   "https://www.hcdn.gob.ar/sesiones/: fetch failed",
-   "https://votaciones.hcdn.gob.ar/votaciones/2026: fetch failed",
-   "listado de sesiones: ninguna fuente de sesiones respondió",
-   "datos.hcdn.gob.ar: fetch failed"
-  ]
- },
- {
   "ts": "2026-11-11T18:45:04.319Z",
   "script": "etl-nomina",
   "cambios": [],
@@ -2358,6 +2336,37 @@
    "https://votaciones.hcdn.gob.ar/votaciones/2026: HTTP 403 en https://votaciones.hcdn.gob.ar/votaciones/2026",
    "listado de sesiones: ninguna fuente de sesiones respondió",
    "datos.hcdn.gob.ar: HTTP 403 en https://datos.hcdn.gob.ar/api/3/action/package_list"
+  ]
+ },
+ {
+  "ts": "2026-12-31T18:51:59.200Z",
+  "script": "etl-nomina",
+  "cambios": [],
+  "errores": [
+   "HTTP 403 en https://www.diputados.gov.ar/diputados/"
+  ],
+  "aborted": true
+ },
+ {
+  "ts": "2026-12-31T18:52:15.528Z",
+  "script": "etl-votaciones",
+  "nuevasSesiones": 9,
+  "nominalDisponible": false,
+  "errores": [
+   "https://www.diputados.gov.ar/sesiones/: HTTP 403 en https://www.diputados.gov.ar/sesiones/",
+   "datos.hcdn.gob.ar: HTTP 403 en https://datos.hcdn.gob.ar/api/3/action/package_list"
+  ],
+  "fuenteSesiones": "https://www.hcdn.gob.ar/sesiones/",
+  "fechasNuevas": [
+   "2026-08-26",
+   "2026-09-09",
+   "2026-10-15",
+   "2026-10-21",
+   "2026-11-18",
+   "2026-11-26",
+   "2026-12-02",
+   "2026-12-16",
+   "2026-12-22"
   ]
  }
 ]
